@@ -28,6 +28,8 @@ python3 deus_cyber_essentials_uk_auditor.py --demo
 
 | Repository | What It Solves (In Plain English) |
 | :--- | :--- |
+| **[`deus-3way-reconciler`](https://github.com/deus-intus/deus-3way-reconciler)** | Stops AI agents from hallucinating financial transactions by enforcing deterministic Three-Way Matching (`[I] == [S] == [C]`). |
+| **[`deus-kalman-demand-filter`](https://github.com/deus-intus/deus-kalman-demand-filter)** | Discrete-event Kalman filter for smoothing noisy demand spikes, volatile spot prices, and routing to optimal suppliers. |
 | **[`deus-uk-business-mcp`](https://github.com/deus-intus/deus-uk-business-mcp)** | Stops AI models from guessing UK VAT math, profit margins, and 3-Way PO reconciliations (`[I]==[S]==[C]`). |
 | **[`deus-minimum-representation-compressor`](https://github.com/deus-intus/deus-minimum-representation-compressor)** | Reference implementation of the **Minimum Representation Thesis** (`94.22%` structured context token reduction, `75.51%` faster latency, `100.0%` accuracy). |
 | **[`deus-bounded-godel-gate`](https://github.com/deus-intus/deus-bounded-godel-gate)** | Solves the **Gödel Agent Self-Modification Paradox** via an external Tarski Meta-Hierarchy judge (`S_1 > S_0`). |
@@ -39,9 +41,9 @@ python3 deus_cyber_essentials_uk_auditor.py --demo
 
 ## Enterprise Deployment: The Turnkey UK Sovereign AI Business OS
 
-Want these verification engines wired natively into **Microsoft 365 (Outlook, Excel, Teams, SharePoint), Xero, Sage, QuickBooks, HubSpot, and Slack** in **48 business hours**—with **zero staff retraining** and **zero per-seat licence fees**?
+Want these verification engines wired natively into **Microsoft 365 (Outlook, Excel, Teams, SharePoint), Xero, Sage, QuickBooks, HubSpot, and Slack** on dedicated on-premise Apple Silicon—with **zero per-seat licence fees** and **100% Perpetual Client Code Ownership via statutory Deed of Assignment under UK IP Law**?
 
-👉 **[Read the Published Thesis (`deusintus.co.uk/thesis`)](https://deusintus.co.uk/thesis#compression-thesis)** | **[Request a £0 Sponsored 48-Hour Prototype (`deusintus.co.uk`)](https://deusintus.co.uk)**
+👉 **[Read the Published Thesis (`deusintus.co.uk/thesis`)](https://deusintus.co.uk/thesis#compression-thesis)** | **[Configure Specification & Claim 1 of 50 Allocations (`deusintus.co.uk/intake`)](https://deusintus.co.uk/intake)** | **[Inspect Sovereign Pricing & Tiers (`deusintus.co.uk/private-access`)](https://deusintus.co.uk/private-access)**
 
 ---
 
