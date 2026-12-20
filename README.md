@@ -35,7 +35,7 @@ python3 -m unittest -v test_auditor.py
 
 All core developer utilities in this suite are free and MIT-licensed so anyone can run local-first, private AI without monthly SaaS rent.
 
-- **Buy Me a Drink / Support Open-Source:** [Support via Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay?sku=buy-me-a-drink)
+- **Buy Me a Drink / Support Open-Source:** [Buy Deus Intus a Drink (Stripe — choose any amount from £3)](https://donate.stripe.com/eVqcN4a7L2UEfQSe6ceME0o) · [Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay)
 - **Read the UK Sovereign AI Guide:** [deusintus.co.uk/blog/sovereign-ai-uk-guide](https://deusintus.co.uk/blog/sovereign-ai-uk-guide)
 - **Explore Sovereign Culture & Unite:** [deusintus.com](https://deusintus.com)
 - **Founding Early Adopters & Turnkey Business Packs:** [deusintus.co.uk/private-access](https://deusintus.co.uk/private-access)
